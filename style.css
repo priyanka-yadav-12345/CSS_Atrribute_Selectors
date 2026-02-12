@@ -1,0 +1,50 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+p{
+    font-size:19px;
+    line-height:25px;
+}
+/*img[alt]{
+    border:3px solid red;
+}*/
+/*img[title]{
+border:3px solid red;
+}*/
+/*input[type]{
+    border:3px solid blue;
+}*/
+/*a[target]{
+    color:red;
+}*/
+/*input[type='text']{
+    border:3px solid red;
+}*/
+/*input[type='password']{
+    border:3px solid red;
+}*/
+/*img[title='flower']{
+  border:3px solid red;
+}*/
+/*img[alt='image of rose flower']{
+ border:3px solid red;
+}*/
+/*img[alt^='image']{
+    border:3px solid red;
+}*/
+/*img[alt|='image']{
+    border:3px solid red;
+}*/
+/*img[alt$='flower']{
+  border:3px solid red;
+}*/
+/* for png images */
+/*a[href$='.png']{
+ color:red;
+}*/
+/*img[alt*= 'of']{
+ border:3px solid red;
+}*/
+img[alt~='of']{
+    border:3px solid blue;
+}
